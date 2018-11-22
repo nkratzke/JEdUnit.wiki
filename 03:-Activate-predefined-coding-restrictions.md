@@ -37,7 +37,7 @@ The following predefined options can be (de-)activated in JEdUnit. The default v
 | `Config.ALLOW_DATAFIELDS = false`, `Config.DATAFIELD_PENALTY = 25` | Checks if datafields (global variables) are used. This is penalized by default. However, this check must be deactivated for object-oriented contexts. |
 | `Config.ALLOW_CONSOLE_OUTPUT=false`, `Config.CONSOLE_OUTPUT_PENALTY=25` | By default `System.out.print()` statements are not allowed and penalized outside the scope of a `main()` method. This check can be deactivated. |
 
-## Combinations
+## Useful option combinations
 
 The following option combinations have to be proven useful in our programming classes.
 
