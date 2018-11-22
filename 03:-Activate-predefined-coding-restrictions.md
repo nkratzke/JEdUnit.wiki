@@ -1,4 +1,4 @@
-It is possible to activate or deactivate common coding restrictions in educational settings. 
+It is possible to activate or deactivate coding restrictions that are common in educational settings. 
 Such restrictions can be set in the `configure()` method via `Config.ALLOW_XYZ` options.
 
 These settings can be used to enforce specific styles of programming in an assignment. E.g.
@@ -23,7 +23,7 @@ public class Checks extends Constraints {
 }
 ```
 
-The following predefined options can be (de-)activated in JEdUnit. The default values are optimized for programming novices. Checks that default to `true` are the default behavior and do not need to be set in a `configure()` method.
+The following predefined options can be (de-)activated in JEdUnit. The default values are optimized for the first programming assignments in a fresh-man programming class. Checks that default to `true` are the default behavior and do not need to be set in a `configure()` method.
 
 | Check/Penality Option | Comment  |
 |-----------------------|----------|
@@ -39,9 +39,12 @@ The following predefined options can be (de-)activated in JEdUnit. The default v
 
 ## Combinations
 
-| Intent                  | Recommended option combination |
-|-------------------------|--------------------------------|
-| To enforce recursions   |`Config.ALLOW_METHODS=true;` `Config.ALLOW_LOOPS=false` `Config.ALLOW_LAMBDAS=false;` `Config.ALLOW_DATAFIELDS=false;` `Config.ALLOW_CONSOLE_OUTPUT=false;`|
-| To enforce lambda functions |`Config.ALLOW_METHODS=false;` `Config.ALLOW_LOOPS=false` `Config.ALLOW_LAMBDAS=true;` `Config.ALLOW_DATAFIELDS=true;` (in order to make the lambda functions accessible for the evaluation logic)|
-| To enforce proper collection usage | `Config.CHECK_COLLECTION_INTERFACES=true;` (this is the default behavior)|
+The following option combinations have to be proven useful in our programming classes.
+
+| Intent                      | Recommended option combination |
+|-----------------------------|--------------------------------|
+| To enforce __recursions__   |`Config.ALLOW_METHODS=true;` `Config.ALLOW_LOOPS=false` `Config.ALLOW_LAMBDAS=false;` `Config.ALLOW_DATAFIELDS=false;` `Config.ALLOW_CONSOLE_OUTPUT=false;`|
+| To enforce __lambda functions__ |`Config.ALLOW_METHODS=false;` `Config.ALLOW_LOOPS=false` `Config.ALLOW_LAMBDAS=true;` `Config.ALLOW_DATAFIELDS=true;` _(to make the lambda functions accessible for the evaluation logic)_|
+| To enforce proper __collection usage__ | `Config.CHECK_COLLECTION_INTERFACES=true;` _(this is the default behavior)_|
+| To allow __classes and OO__ | `Config.ALLOW_DATAFIELDS=true;` |
 
