@@ -60,7 +60,7 @@ To emulate the VPL _evaluate command__ you can do the following:
 ./vpl_execution
 ```
 
-This will generate the following output on your console:
+This will generate the following (shortened) output on your console:
 
 ```
 Comment :=>>JEdUnit 0.1.23
@@ -90,11 +90,7 @@ Comment :=>>
 Comment :=>>- [25,00%]: Boundary testcases (unknown test cases)
 Comment :=>>Check 3: [FAILED] countChars('x', "") should return 0. but returned -1. (0 of 10 points)
 Comment :=>>Check 4: [FAILED] countChars('X', "") should return 0. but returned -1. (0 of 10 points)
-Comment :=>>Check 5: [FAILED] countChars('x', "x") should return 1. but returned -1. (0 of 5 points)
-Comment :=>>Check 6: [FAILED] countChars('X', "x") should return 1. but returned -1. (0 of 5 points)
-Comment :=>>Check 7: [FAILED] countChars('x', "X") should return 1. but returned -1. (0 of 5 points)
-Comment :=>>Check 8: [FAILED] countChars('X', "X") should return 1. but returned -1. (0 of 5 points)
-Comment :=>>Check 9: [FAILED] countChars('X', "ax") should return 1. but returned -1. (0 of 5 points)
+[...]
 Comment :=>>Check 10: [FAILED] countChars('x', "Xa") should return 1. but returned -1. (0 of 5 points)
 Comment :=>>Result for this test: 0 of 50 points (0%)
 Comment :=>>Current percentage: 0%
@@ -103,11 +99,7 @@ Comment :=>>
 Comment :=>>- [50,00%]: Randomized testcases
 Comment :=>>Check 11: [FAILED] countChars('m', "mmmG!!v!!!&T?c") should return 3. but returned -1. (0 of 5 points)
 Comment :=>>Check 12: [FAILED] countChars('M', "mmm!§?!!&?§§?§") should return 3. but returned -1. (0 of 5 points)
-Comment :=>>Check 13: [FAILED] countChars('m', "!V&D?Kq!%!!MMM") should return 3. but returned -1. (0 of 5 points)
-Comment :=>>Check 14: [FAILED] countChars('M', "!!§Z!?!C%!§%!$M") should return 1. but returned -1. (0 of 5 points)
-Comment :=>>Check 15: [FAILED] countChars('m', "CJv%?%M?wd§&!") should return 1. but returned -1. (0 of 5 points)
-Comment :=>>Check 16: [FAILED] countChars('M', "§h&!?MM!§&%§") should return 2. but returned -1. (0 of 5 points)
-Comment :=>>Check 17: [FAILED] countChars('m', "BVP!!?Vm§&§§&") should return 1. but returned -1. (0 of 5 points)
+[...]
 Comment :=>>Check 18: [FAILED] countChars('M', "§?M&!!s!QK&§NS§hmm$O§B$!$$") should return 3. but returned -1. (0 of 5 points)
 Comment :=>>Result for this test: 0 of 40 points (0%)
 Comment :=>>Current percentage: 0%
