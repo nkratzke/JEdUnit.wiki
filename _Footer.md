@@ -1,3 +1,1 @@
-<center>
-<a href="https://github.com/nkratzke/VPL-java-template">JEdUnit</a> &copy; 2018
-</center>
+[JEdUnit](https://github.com/nkratzke/VPL-java-template) &copy; 2018
