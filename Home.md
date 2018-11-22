@@ -57,9 +57,9 @@ The created template contains an entirely running example assignment (a `countCh
 Usually, you will evolve the running example into your assignment. If these are your first steps, you can skip this section. This Wiki provides further paragraphs that will explain how you can
 
 - [develop test cases](01.-How-to-develop-test-cases)
+- [configure checkstyle](02.-How-to-cinfugre-checkstyle)
+- [configure predefined coding restrictions](03.-How-to-use-predefined-coding-restrictions)
 - create randomized test data
-- configure checkstyle
-- [configure predefined coding restrictions](03.-Activate-predefined-coding-restrictions)
 - and more.
 
 ### Validate your assignment logic locally
