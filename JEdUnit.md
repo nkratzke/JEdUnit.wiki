@@ -1,5 +1,3 @@
-# JEdUnit
-
 JEdUnit is a kind of a unit testing framework with a special focus on educational aspects. It strives to simplify automatic evaluation of (small) __Java__ programming assignments using [Moodle](https://moodle.org/) and [VPL](http://vpl.dis.ulpgc.es/).
 
 We developed this framework mainly for our own purposes at the Lübeck University of Applied Sciences.
