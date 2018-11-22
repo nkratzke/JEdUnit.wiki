@@ -1,7 +1,7 @@
 JEdUnit is a kind of a unit testing framework with a special focus on educational aspects. It strives to simplify automatic evaluation of (small) __Java__ programming assignments using [Moodle](https://moodle.org/) and [VPL](http://vpl.dis.ulpgc.es/).
 
-We developed this framework mainly for our own purposes at the Lübeck University of Applied Sciences.
-However, this framework might be helpful for other programming instructors and that is why this framework is provided as open source.
+We developed this framework mainly for our purposes at the Lübeck University of Applied Sciences.
+However, this framework might be helpful for other programming instructors, and that is why this framework is provided as open source.
 
 ## Intended audience and usage
 
@@ -27,7 +27,7 @@ First of all, initialize a directory on your local machine and then run:
 curl -s https://raw.githubusercontent.com/nkratzke/VPL-java-template/working/init.sh | sh
 ```
 
-This will initialize a new programming assignment with all necessary dependencies in a similar way the assignment is processed by the VPL plugin. This script will print the following to your console
+This script will initialize a new programming assignment with all necessary dependencies in a similar way the VPL plugin processes the assignment. This script will print the following to your console
 
 ```
 Downloading JEdUnit
@@ -42,13 +42,13 @@ Preparing Solution.java
 Preparing Checks.java
 ```
 
-The following three files are of major importance:
+The following three files are of vital importance:
 
 - `Main.java` is the file provided to students. Students should extend this file with their submission _(for single file submissions)_.
 - `Solution.java` is the file where the reference solution is defined. Students are not aware of this file.
 - `Checks.java` defines the evaluation logic and test data generation. This file normally uses the `Solution.java` file for correctness checks.
 
-The created template contains a fully running example assignment (a `countChars()` method that should count a specific character `c` in a string `s`). 
+The created template contains an entirely running example assignment (a `countChars()` method that should count a specific character `c` in a string `s`). 
 
 ### Validate your assignment logic locally
 
@@ -116,13 +116,14 @@ We recommend studying at least the following VPL related documentation
 to create a basic VPL assignment in Moodle. Then process the following steps:
 
 1. Import the following __requested files__ `Main.java` via the Moodle web interface from this repository as a __starting point for your students__.
-2. Import the following __execution files__ `Checks.java`, `Solution.java`, `style_checks.xml`, `vpl_evaluate.sh`, `vpl_run.sh`, `jedunit.jar`, and `checkstyle.jar` via the Moodle web interface from this directory.
-    - `Solution.java` is where you should place your reference solution.
-    - `Checks.java` is where you place your grading test cases.
-    - _`style_checks.xml` is a [checkstyle](http://checkstyle.sourceforge.net/index.html) file that is used to enforce coding standards. In most cases, you do not need to touch this file._
-    - _`vpl_run.sh` compiles and executes the `Main.java`. It is triggered by the VPL run command. In most cases, you do not need to touch this file._
-    - _`vpl_evaluate.sh` runs checkstyle, compiles all Java files for evaluation, and executes `Checks.java` to evaluate student submissions. It is triggered by the VPL evaluate command. In most cases, you do not need to touch this file._
-    - `jedunit.jar`, and `checkstyle.jar` are Java libraries that are needed on the classpath. Do not touch these files.
+2. Import the following __execution files__ via the Moodle web interface from this directory
+    - `Checks.java`
+    - `Solution.java`
+    - `style_checks.xml`
+    - `vpl_evaluate.sh`
+    - `vpl_run.sh`
+    - `jedunit.jar`
+    - `checkstyle.jar` 
 3. __!!!IMPORTANT!!!__ Select `jedunit.jar` as a __to be kept file__ via the Moodle web interface (otherwise your evaluation will not work).
 
 ### Moodle Tip
