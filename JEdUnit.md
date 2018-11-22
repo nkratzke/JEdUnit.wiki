@@ -14,9 +14,10 @@ We assume the reader to be familiar with Java in general.
 
 The following workflow is recommended to set up a new programming assignment.
 
-- Initialize an assignment locally
-- Validate your assignment locally
-- Import the assignment into Moodle as a VPL task
+1. Initialize an assignment locally
+2. Adapt the example
+3. Validate your assignment locally
+4. Import the assignment into Moodle as a VPL task
 
 ### Initialize an assignment locally
 
@@ -48,6 +49,16 @@ The following three files are of vital importance:
 - `Checks.java` defines the evaluation logic and test data generation. This file normally uses the `Solution.java` file for correctness checks.
 
 The created template contains an entirely running example assignment (a `countChars()` method that should count a specific character `c` in a string `s`). 
+
+### Adapt the running example
+
+Normally, you will evolve the running example into your own assignment. If these are your first steps you can skip this section. This Wiki provides further sections that will explain how you can
+
+- develop test cases
+- create randomized test data
+- configure checkstyle
+- configure predefined coding restrictions
+- and more.
 
 ### Validate your assignment logic locally
 
