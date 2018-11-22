@@ -1,1 +1,1 @@
-JEdUnit, MIT License, (C) 2018
+[JEdUnit](https://github.com/nkratzke/VPL-java-template) &copy; 2018
