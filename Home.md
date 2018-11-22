@@ -120,12 +120,12 @@ and can be tested to check your assignment evaluation logic locally. The lines s
 
 ### Import the assignment into Moodle as a VPL task
 
-We recommend studying at least the following VPL related documentation
+The VPL documentation is ... well ... _"fragmented"_. Therefore, we recommend studying at least the following VPL related documentation
 
 - [VPL General documentation](http://vpl.dis.ulpgc.es/index.php/support)
 - [Moodle VPL Tutorials](http://www.science.smith.edu/dftwiki/index.php/Moodle_VPL_Tutorials) from Smith College
 
-to create a basic VPL assignment in Moodle. Then process the following steps:
+before you create your first VPL assignment in Moodle. However, a JEdUnit template is a good starting point. If the above mentioned output is generated just follow these steps:
 
 1. Import the following __requested files__ `Main.java` via the Moodle web interface from this repository as a __starting point for your students__.
 2. Import the following __execution files__ via the Moodle web interface from this directory
