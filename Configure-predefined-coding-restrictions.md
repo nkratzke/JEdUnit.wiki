@@ -1,0 +1,1 @@
+You can activate or deactivate coding restrictions common in educational settings. For instance to prohibit loops or lambda functions in assignments that should be solved recursively. These restrictions can be set in the `configure()` method via `Config.ALLOW_`_{RESTRICTION}_ options.
