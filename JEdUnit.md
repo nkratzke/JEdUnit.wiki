@@ -40,8 +40,8 @@ Preparing Checks.java
 
 The following three files are of major importance:
 
-- `Main.java` is the file provided to students. They should develop their solution in this file _(for single file submissions)_.
-- `Solution.java` is the file where the reference solution is defined. This file is not aware to students.
+- `Main.java` is the file provided to students. Students should extend this file with their submission _(for single file submissions)_.
+- `Solution.java` is the file where the reference solution is defined. Students are not aware of this file.
 - `Checks.java` defines the evaluation logic and test data generation. This file normally uses the `Solution.java` file for correctness checks.
 
 The created template contains a fully running example assignment (a `countChars()` method that should count a specific character `c` in a string `s`). 
@@ -120,23 +120,23 @@ and can be tested to check your assignment evaluation logic locally. The lines s
 
 ### Create a VPL assignment in Moodle
 
-We recommend to study at least the following VPL related documentation
+We recommend studying at least the following VPL related documentation
 
 - [VPL General documentation](http://vpl.dis.ulpgc.es/index.php/support)
 - [Moodle VPL Tutorials](http://www.science.smith.edu/dftwiki/index.php/Moodle_VPL_Tutorials) from Smith College
 
-to create a basic VPL assignemnt in Moodle. Then process the following steps:
+to create a basic VPL assignment in Moodle. Then process the following steps:
 
-1. Import the following __requested files__ `Main.java` via the Moodle web interface from this repository as __starting point for your students__.
+1. Import the following __requested files__ `Main.java` via the Moodle web interface from this repository as a __starting point for your students__.
 2. Import the following __execution files__ `Checks.java`, `Solution.java`, `style_checks.xml`, `vpl_evaluate.sh`, `vpl_run.sh`, `jedunit.jar`, and `checkstyle.jar` via the Moodle web interface from this directory.
     - `Solution.java` is where you should place your reference solution.
     - `Checks.java` is where you place your grading test cases.
-    - _`style_checks.xml` is a [checkstyle](http://checkstyle.sourceforge.net/index.html) file that is used to enforce coding standards. In most cases you do not need to touch this file._
-    - _`vpl_run.sh` is the VPL run script that compiles and executes the `Main.java`. In most cases you do not need to touch this file._
-    - _`vpl_evaluate.sh` is the VPL evaluate script that runs checkstyle, compiles all Java files for evaluation, and executes `Checks.java` to evaluate student submissions. In most cases you do not need to touch this file._
+    - _`style_checks.xml` is a [checkstyle](http://checkstyle.sourceforge.net/index.html) file that is used to enforce coding standards. In most cases, you do not need to touch this file._
+    - _`vpl_run.sh` compiles and executes the `Main.java`. It is triggered by the VPL run command. In most cases, you do not need to touch this file._
+    - _`vpl_evaluate.sh` runs checkstyle, compiles all Java files for evaluation, and executes `Checks.java` to evaluate student submissions. It is triggered by the VPL evaluate command. In most cases, you do not need to touch this file._
     - `jedunit.jar`, and `checkstyle.jar` are Java libraries that are needed on the classpath. Do not touch these files.
 3. __!!!IMPORTANT!!!__ Select `jedunit.jar` as a __to be kept file__ via the Moodle web interface (otherwise your evaluation will not work).
 
 ### Moodle Tip
 
-It is recommended to do these __settings only once for a Moodle course__ and derive all your assignments via the __"based-on"__ feature of the Moodle VPL plugin.
+It is recommended to do these __settings only once for a Moodle course__ and to derive all your assignments via the __"based-on"__ feature of the Moodle VPL plugin.
