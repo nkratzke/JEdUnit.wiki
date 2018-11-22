@@ -132,4 +132,4 @@ It is recommended to do these __settings only once for a Moodle course__ and to 
 
 - `Checks.java`
 - `Solution.java`
-- 'Main.java`
+- `Main.java`
