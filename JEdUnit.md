@@ -128,4 +128,8 @@ to create a basic VPL assignment in Moodle. Then process the following steps:
 
 ### Moodle Tip
 
-It is recommended to do these __settings only once for a Moodle course__ and to derive all your assignments via the __"based-on"__ feature of the Moodle VPL plugin.
+It is recommended to do these __settings only once for a Moodle course__ and to derive all your assignments via the __"based-on"__ feature of the Moodle VPL plugin. So, you just need to import the assignment specific files
+
+- `Checks.java`
+- `Solution.java`
+- 'Main.java`
