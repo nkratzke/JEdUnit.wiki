@@ -71,7 +71,7 @@ To emulate the VPL __run command__ you can do the following:
 ./vpl_execution
 ```
 
-To emulate the VPL _evaluate command__ you can do the following:
+To emulate the VPL __evaluate command__ you can do the following:
 
 ```
 ./vpl_evaluate.sh
