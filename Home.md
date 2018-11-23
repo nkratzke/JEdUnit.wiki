@@ -54,7 +54,7 @@ The created template contains an entirely running example assignment (a `countCh
 
 ### Adapt the running example
 
-Usually, you will evolve the running example into your assignment. If these are your first steps, you can skip this section. This Wiki provides further paragraphs that will explain how you can
+Usually, you will evolve and modify the running example to create your own assignments. If these are your first steps, you can skip this section. This Wiki provides further paragraphs that will explain how you can
 
 - [develop test cases](01.-How-to-develop-test-cases)
 - [configure checkstyle](02.-How-to-configure-checkstyle)
