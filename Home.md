@@ -56,8 +56,9 @@ Usually, you will evolve and modify the running example to create your assignmen
 
 - [develop test cases](01.-How-to-develop-test-cases)
 - [configure checkstyle](02.-How-to-configure-checkstyle)
-- [configure predefined coding restrictions](03.-DSL-to-use-predefined-code-inspections)
+- [configure predefined code inspections](03.-DSL-to-use-predefined-code-inspections)
 - [create randomized test data](04.-DSL-for-randomized-test-data)
+- [write own code inspections](05.-DSL-to-write-code-inspections)
 - and more.
 
 ### Validate your assignment logic locally
