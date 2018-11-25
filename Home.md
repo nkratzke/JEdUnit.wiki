@@ -1,10 +1,10 @@
-JEdUnit is a unit testing framework with a special focus on educational aspects. It strives to simplify automatic evaluation of (small) __Java__ programming assignments using [Moodle](https://moodle.org/) and [VPL](http://vpl.dis.ulpgc.es/).
+JEdUnit is a unit testing framework with a specific focus on educational aspects. It strives to simplify automatic evaluation of (small) __Java__ programming assignments using [Moodle](https://moodle.org/) and [VPL](http://vpl.dis.ulpgc.es/).
 
-We developed this framework mainly for our purposes in programming classes at the Lübeck University of Applied Sciences. However, this framework might be helpful for other programming instructors, and that is why this framework is provided as open source.
+We developed this framework mainly for our purposes in programming classes at the Lübeck University of Applied Sciences. However, this framework might be helpful for other programming instructors. Therefore, we provide it as open source.
 
 ## Intended audience and usage
 
-This framework is written for programming instructors and teachers at schools, colleges, universities or further
+This framework is for programming instructors and teachers at schools, colleges, universities or further
 programming training facilities that want (or need) to automatically evaluate and grade (small)
 Java programming assignments typically at a "freshman" (1st/2nd semester) level.
 
@@ -52,7 +52,7 @@ The created template contains an entirely running example assignment (a `countCh
 
 ### Adapt the running example
 
-Usually, you will evolve and modify the running example to create your own assignments. If these are your first steps, you can skip this section. This Wiki provides further paragraphs that will explain how you can
+Usually, you will evolve and modify the running example to create your assignments. If these are your first steps, you can skip this section. This Wiki provides further paragraphs that will explain how you can
 
 - [develop test cases](01.-How-to-develop-test-cases)
 - [configure checkstyle](02.-How-to-configure-checkstyle)
@@ -118,12 +118,12 @@ So, `vpl_run.sh` and `vpl_evaluate.sh` can be used to check your assignment eval
 
 ### Import the assignment into Moodle as a VPL task
 
-The VPL documentation is ... well ... _"fragmented"_. Therefore, we recommend studying at least the following VPL related documentation
+The VPL documentation is ... well ... _"fragmented"_. Therefore, we recommend studying at least the following VPL related documentation before you create your first VPL assignment in Moodle:
 
 - [VPL General documentation](http://vpl.dis.ulpgc.es/index.php/support)
 - [Moodle VPL Tutorials](http://www.science.smith.edu/dftwiki/index.php/Moodle_VPL_Tutorials) from Smith College
 
-before you create your first VPL assignment in Moodle. However, a JEdUnit template is a good starting point. If the above mentioned output is generated just follow these steps:
+However, a JEdUnit template is a good starting point. If the output as mentioned above is generated follow these steps:
 
 1. Import the following __requested files__ `Main.java` via the Moodle web interface from this repository as a __starting point for your students__.
 2. Import the following __execution files__ via the Moodle web interface from this directory
@@ -138,7 +138,7 @@ before you create your first VPL assignment in Moodle. However, a JEdUnit templa
 
 ### Moodle Tip
 
-It is recommended to do these __settings only once for a Moodle course__ and to derive all your assignments via the __"based-on"__ feature of the Moodle VPL plugin. So, you just need to import the assignment specific files
+It is recommended to do these __settings only once for a Moodle course__ and to derive all your assignments via the __"based-on"__ feature of the Moodle VPL plugin. So, you only need to import the assignment specific files
 
 - `Checks.java`
 - `Solution.java`
