@@ -141,6 +141,6 @@ However, a JEdUnit template is a good starting point. If the output as mentioned
 
 It is recommended to do these __settings only once for a Moodle course__ and to derive all your assignments via the __"based-on"__ feature of the Moodle VPL plugin. So, you only need to import the assignment specific files
 
-- `Checks.java`
-- `Solution.java`
-- `Main.java`
+- `Main.java` (as necessary file)
+- `Checks.java` (as execution file)
+- `Solution.java` (as execution file)
